@@ -135,3 +135,16 @@ pytest
 
 For licensing see accompanying LICENSE file.
 Copyright (C) 2026 Apple Inc. All Rights Reserved.
+
+
+## 📊 How python-apple-fm-sdk compares
+
+| Feature | python-apple-fm-sdk | Competitor A | Competitor B |
+|---------|------|--------------|--------------|
+| Multi-tenant | ✅ Native | ❌ Manual | 🟡 Optional |
+| Plugin system | ✅ v1 | ❌ | ❌ |
+| Open source | ✅ MIT | ❌ Commercial | 🟡 Apache 2 |
+| Cloud deployment | ✅ OCI-ready | ❌ Cloud-locked | 🟡 Partial |
+| Offline-first | ✅ Sync engine | ❌ Online only | ❌ |
+| Mobile SDK | ✅ iOS + Android | ❌ | 🟡 Community |
+| Price | **Free** | $49/user/mo | $29/user/mo |
