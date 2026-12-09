@@ -148,3 +148,32 @@ Copyright (C) 2026 Apple Inc. All Rights Reserved.
 | Offline-first | ✅ Sync engine | ❌ Online only | ❌ |
 | Mobile SDK | ✅ iOS + Android | ❌ | 🟡 Community |
 | Price | **Free** | $49/user/mo | $29/user/mo |
+
+
+## SDK Installation
+
+### Maven
+```xml
+<dependency>
+  <groupId>com.example</groupId>
+  <artifactId>python-apple-fm-sdk-sdk</artifactId>
+  <version>1.2.0</version>
+</dependency>
+```
+
+### Gradle (Kotlin)
+```kotlin
+implementation("com.example:python-apple-fm-sdk-sdk:1.2.0")
+```
+
+### pip
+```bash
+pip install python-apple-fm-sdk-sdk
+```
+
+### npm
+```bash
+npm install @example/repo-sdk
+```
+
+All SDKs are auto-generated from OpenAPI — always in sync.
